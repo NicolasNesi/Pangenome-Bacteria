@@ -50,5 +50,6 @@ The beginning directory structure should be:
 
 ## Pipeline workflow ##
 
-![Figure_Pipeline_Pangenome_Comparativegenomics](https://github.com/user-attachments/assets/1857b1e0-5df9-4dee-bdf5-abd867eaee1c)
+![Figure_Pipeline_Pangenome_Comparativegenomics](docs/Figure_Pipeline_Pangenome_Comparativegenomics.png)
+
 
